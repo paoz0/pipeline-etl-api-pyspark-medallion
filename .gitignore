@@ -1,0 +1,10 @@
+# Entornos y caché
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS / Editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
